@@ -6,6 +6,8 @@ I'm a Greenfield Builder and Tech Lead. I architect scalable systems from scratc
 
 **Why "Romantic Developer"?** It's about building with user understanding, design finesse, and a long-term dedication to creating technology that has lasting meaning.
 
+🔭 **Currently:** working on AI, robotics and open source.
+
 ### ✨ &nbsp; What I bring
 
 - **0-to-1 product and technical leadership:** architecting scalable platforms from greenfield to market.
