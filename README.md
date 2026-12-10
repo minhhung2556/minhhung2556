@@ -32,6 +32,21 @@ I've built mobile apps used by millions, and I keep making the IT community a li
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_login_template/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_login_template)
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_horizontal_date_picker/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_horizontal_date_picker)
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_fractal/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_fractal)
+[<img src="https://github.com/minhhung2556/romantic_project_flutter_agent_cursors/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_agent_cursors)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_widget/raw/main/demo.gif" width="176" />](https://pub.dev/packages/romantic_shader_widget)
+
+<br />
+
+### 🎨 &nbsp; Shader previews
+
+Ready-to-use fragment shaders for [`romantic_shader_widget`](https://pub.dev/packages/romantic_shader_widget). More in [romantic_project_shader_files](https://github.com/minhhung2556/romantic_project_shader_files).
+
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/singularity/preview.gif" width="176" alt="Singularity" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/singularity)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/sunset/preview.gif" width="176" alt="Sunset" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/sunset)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/luminescence/preview.gif" width="176" alt="Luminescence" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/luminescence)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/liquid_glass/preview.gif" width="176" alt="Liquid Glass" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/liquid_glass)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/space_jewels/preview.gif" width="176" alt="Space Jewels" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/space_jewels)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/nebula/preview.gif" width="176" alt="Nebula" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/nebula)
 
 <br />
 
