@@ -1,20 +1,24 @@
 ### 👋 &nbsp; Hi there, I'm Hưng, aka [Romantic Developer](https://romanticdeveloper.com)
 
-I've spent 14+ years building and shipping software, from the early dotcom era to today's fast-moving AI landscape. My core passion has stayed the same through every shift: taking complex ideas from zero to production.
+**Applied AI Engineer & Solution Architect.** I build AI products end to end, from prototype to production, with a close eye on security, risk and cost.
 
-I'm a Greenfield Builder and Tech Lead. I architect scalable systems from scratch, work well in high-ambiguity environments, and bring products to life with clean engineering and pragmatic product thinking. Right now I'm building **Hooemi** as Founder, and exploring AI-driven platforms and intelligent hardware.
+I've spent 14+ years building software, from the early dotcom era to today's AI landscape. I own a product from idea, architecture and build to launch and operations. Right now I'm building **Hooemi** as Founder, working hands-on with AI agents and LLM apps. I look at the whole system, not just the model.
 
-**Why "Romantic Developer"?** It's about building with user understanding, design finesse, and a long-term dedication to creating technology that has lasting meaning.
+I also advise on the architecture of AI products: build versus buy, technical debt, and whether an AI feature creates real value.
 
-🔭 **Currently:** working on AI, robotics and open source.
+**Why "Romantic Developer"?** The name comes from the Korean drama Dr. Romantic: real craft, and real care for the people who use what you build.
+
+🔭 **Currently:** building AI-native products, working on AI, robotics and open source.
 
 ### ✨ &nbsp; What I bring
 
-- **0-to-1 product and technical leadership:** architecting scalable platforms from greenfield to market.
-- **Deep tech evolution:** 14+ years of hands-on work across full-stack architectures, serverless platforms, and modern AI integrations.
-- **Entrepreneurial and product mindset:** engineering precision with startup speed, to validate, build, and scale products efficiently.
+- **End-to-end product building:** idea, architecture, build, launch and operations, owned by one person.
+- **Whole-system optimization:** reliability, cost and performance tuned across the system, not only the model.
+- **Risk and security control:** AI features that hold up under real use, not only in a demo.
 
-I've built mobile apps used by millions, and I keep making the IT community a little more romantic through open source. I'm always open to connecting with fellow builders, tech leaders, and innovators shaping the future of AI and software engineering.
+**Tools I work with:** Claude, Cursor (now Grok Build), Grok Bot.
+
+I've built mobile apps used by millions, and I keep making the IT community a little more romantic through open source.
 
 ### 🔥 &nbsp; Romantic Project
 
