@@ -96,20 +96,6 @@ Fragment shaders ready for [`romantic_shader_widget`](https://pub.dev/packages/r
 
 <br />
 
-### 🚀 &nbsp; Latest releases
-
-<!-- releases:start -->
-| Package | Version | Published |
-| --- | --- | --- |
-| [flutter_agent_cursors](https://pub.dev/packages/flutter_agent_cursors) | 1.0.0 | 2026-12-10 |
-| [flutter_bouncing_text](https://pub.dev/packages/flutter_bouncing_text) | 2.0.0 | 2026-12-10 |
-| [flutter_circle_chart](https://pub.dev/packages/flutter_circle_chart) | 2.0.0 | 2026-12-10 |
-| [flutter_collapsing_toolbar](https://pub.dev/packages/flutter_collapsing_toolbar) | 2.0.0 | 2026-12-10 |
-| [flutter_folding_card](https://pub.dev/packages/flutter_folding_card) | 2.0.0 | 2026-12-10 |
-<!-- releases:end -->
-
-<br />
-
 ### 🔗 &nbsp; Reference links
 
 - [<img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Dart-logo.png" width="26px" /> Pub.dev](https://pub.dev/publishers/romanticdeveloper.com/packages)
