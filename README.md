@@ -35,6 +35,10 @@ I've built mobile apps used by millions, and I keep making the IT community a li
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_animated_barcode_scanner/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_animated_barcode_scanner)
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_horizontal_featured_list/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_horizontal_featured_list)
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_login_template/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_login_template)
+[<img src="https://github.com/minhhung2556/romantic_project_flutter_bloom_strip/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_bloom_strip)
+[<img src="https://github.com/minhhung2556/romantic_project_flutter_lens_wall/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_lens_wall)
+[<img src="https://github.com/minhhung2556/romantic_project_react_bloom_strip/raw/main/demo.gif" width="176" />](https://www.npmjs.com/package/react-bloom-strip)
+[<img src="https://github.com/minhhung2556/romantic_project_react_lens_wall/raw/main/demo.gif" width="176" />](https://www.npmjs.com/package/react-lens-wall)
 
 **Animation and effects**
 
@@ -43,6 +47,7 @@ I've built mobile apps used by millions, and I keep making the IT community a li
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_fractal/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_fractal)
 [<img src="https://raw.githubusercontent.com/minhhung2556/minhhung2556/master/netflix.gif" width="176" />](https://minhhung2556.medium.com/romantic-project-how-to-create-the-netflix-logo-animation-in-flutter-ae20b40d6a7f)
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_agent_cursors/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_agent_cursors)
+[<img src="https://github.com/minhhung2556/romantic_project_flutter_motion_gate/raw/main/demo.gif" width="176" />](https://pub.dev/packages/flutter_motion_gate)
 
 **Shaders**
 
@@ -65,6 +70,7 @@ Fragment shaders ready for [`romantic_shader_widget`](https://pub.dev/packages/r
 | `flutter_add_to_cart_button` | [![pub](https://img.shields.io/pub/v/flutter_add_to_cart_button?label=pub)](https://pub.dev/packages/flutter_add_to_cart_button) ![likes](https://img.shields.io/pub/likes/flutter_add_to_cart_button) ![points](https://img.shields.io/pub/points/flutter_add_to_cart_button) |
 | `flutter_agent_cursors` | [![pub](https://img.shields.io/pub/v/flutter_agent_cursors?label=pub)](https://pub.dev/packages/flutter_agent_cursors) ![likes](https://img.shields.io/pub/likes/flutter_agent_cursors) ![points](https://img.shields.io/pub/points/flutter_agent_cursors) |
 | `flutter_animated_barcode_scanner` | [![pub](https://img.shields.io/pub/v/flutter_animated_barcode_scanner?label=pub)](https://pub.dev/packages/flutter_animated_barcode_scanner) ![likes](https://img.shields.io/pub/likes/flutter_animated_barcode_scanner) ![points](https://img.shields.io/pub/points/flutter_animated_barcode_scanner) |
+| `flutter_bloom_strip` | [![pub](https://img.shields.io/pub/v/flutter_bloom_strip?label=pub)](https://pub.dev/packages/flutter_bloom_strip) ![likes](https://img.shields.io/pub/likes/flutter_bloom_strip) ![points](https://img.shields.io/pub/points/flutter_bloom_strip) |
 | `flutter_bouncing_text` | [![pub](https://img.shields.io/pub/v/flutter_bouncing_text?label=pub)](https://pub.dev/packages/flutter_bouncing_text) ![likes](https://img.shields.io/pub/likes/flutter_bouncing_text) ![points](https://img.shields.io/pub/points/flutter_bouncing_text) |
 | `flutter_circle_chart` | [![pub](https://img.shields.io/pub/v/flutter_circle_chart?label=pub)](https://pub.dev/packages/flutter_circle_chart) ![likes](https://img.shields.io/pub/likes/flutter_circle_chart) ![points](https://img.shields.io/pub/points/flutter_circle_chart) |
 | `flutter_collapsing_toolbar` | [![pub](https://img.shields.io/pub/v/flutter_collapsing_toolbar?label=pub)](https://pub.dev/packages/flutter_collapsing_toolbar) ![likes](https://img.shields.io/pub/likes/flutter_collapsing_toolbar) ![points](https://img.shields.io/pub/points/flutter_collapsing_toolbar) |
@@ -72,10 +78,21 @@ Fragment shaders ready for [`romantic_shader_widget`](https://pub.dev/packages/r
 | `flutter_fractal` | [![pub](https://img.shields.io/pub/v/flutter_fractal?label=pub)](https://pub.dev/packages/flutter_fractal) ![likes](https://img.shields.io/pub/likes/flutter_fractal) ![points](https://img.shields.io/pub/points/flutter_fractal) |
 | `flutter_horizontal_date_picker` | [![pub](https://img.shields.io/pub/v/flutter_horizontal_date_picker?label=pub)](https://pub.dev/packages/flutter_horizontal_date_picker) ![likes](https://img.shields.io/pub/likes/flutter_horizontal_date_picker) ![points](https://img.shields.io/pub/points/flutter_horizontal_date_picker) |
 | `flutter_jelly_tab_bar` | [![pub](https://img.shields.io/pub/v/flutter_jelly_tab_bar?label=pub)](https://pub.dev/packages/flutter_jelly_tab_bar) ![likes](https://img.shields.io/pub/likes/flutter_jelly_tab_bar) ![points](https://img.shields.io/pub/points/flutter_jelly_tab_bar) |
+| `flutter_lens_wall` | [![pub](https://img.shields.io/pub/v/flutter_lens_wall?label=pub)](https://pub.dev/packages/flutter_lens_wall) ![likes](https://img.shields.io/pub/likes/flutter_lens_wall) ![points](https://img.shields.io/pub/points/flutter_lens_wall) |
+| `flutter_motion_gate` | [![pub](https://img.shields.io/pub/v/flutter_motion_gate?label=pub)](https://pub.dev/packages/flutter_motion_gate) ![likes](https://img.shields.io/pub/likes/flutter_motion_gate) ![points](https://img.shields.io/pub/points/flutter_motion_gate) |
 | `flutter_rating_stars` | [![pub](https://img.shields.io/pub/v/flutter_rating_stars?label=pub)](https://pub.dev/packages/flutter_rating_stars) ![likes](https://img.shields.io/pub/likes/flutter_rating_stars) ![points](https://img.shields.io/pub/points/flutter_rating_stars) |
 | `flutter_round_slider` | [![pub](https://img.shields.io/pub/v/flutter_round_slider?label=pub)](https://pub.dev/packages/flutter_round_slider) ![likes](https://img.shields.io/pub/likes/flutter_round_slider) ![points](https://img.shields.io/pub/points/flutter_round_slider) |
 | `flutter_story_list` | [![pub](https://img.shields.io/pub/v/flutter_story_list?label=pub)](https://pub.dev/packages/flutter_story_list) ![likes](https://img.shields.io/pub/likes/flutter_story_list) ![points](https://img.shields.io/pub/points/flutter_story_list) |
 | `romantic_shader_widget` | [![pub](https://img.shields.io/pub/v/romantic_shader_widget?label=pub)](https://pub.dev/packages/romantic_shader_widget) ![likes](https://img.shields.io/pub/likes/romantic_shader_widget) ![points](https://img.shields.io/pub/points/romantic_shader_widget) |
+
+<br />
+
+### 📦 &nbsp; Packages on npm
+
+| Package | Version, downloads |
+| --- | --- |
+| `react-bloom-strip` | [![npm](https://img.shields.io/npm/v/react-bloom-strip?label=npm)](https://www.npmjs.com/package/react-bloom-strip) ![downloads](https://img.shields.io/npm/dm/react-bloom-strip) |
+| `react-lens-wall` | [![npm](https://img.shields.io/npm/v/react-lens-wall?label=npm)](https://www.npmjs.com/package/react-lens-wall) ![downloads](https://img.shields.io/npm/dm/react-lens-wall) |
 
 <br />
 
