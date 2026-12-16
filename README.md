@@ -52,12 +52,24 @@ I've built mobile apps used by millions, and I keep making the IT community a li
 **Shaders**
 
 [<img src="https://github.com/minhhung2556/romantic_project_shader_widget/raw/main/demo.gif" width="176" />](https://pub.dev/packages/romantic_shader_widget)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/singularity/preview.gif" width="176" alt="Singularity" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/singularity)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/sunset/preview.gif" width="176" alt="Sunset" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/sunset)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/luminescence/preview.gif" width="176" alt="Luminescence" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/luminescence)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/2d_cloud/preview.gif" width="176" alt="2D Cloud" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/2d_cloud)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/fire/preview.gif" width="176" alt="Fire" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/fire)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/fractal_thing/preview.gif" width="176" alt="Fractal Thing" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/fractal_thing)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/geodesic_tiling/preview.gif" width="176" alt="Geodesic Tiling" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/geodesic_tiling)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/glass_field/preview.gif" width="176" alt="Glass Field" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/glass_field)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/jello_lights/preview.gif" width="176" alt="Jello Lights" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/jello_lights)
 [<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/liquid_glass/preview.gif" width="176" alt="Liquid Glass" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/liquid_glass)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/space_jewels/preview.gif" width="176" alt="Space Jewels" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/space_jewels)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/luminescence/preview.gif" width="176" alt="Luminescence" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/luminescence)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/matrix/preview.gif" width="176" alt="Matrix" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/matrix)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/menger_journey/preview.gif" width="176" alt="Menger Journey" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/menger_journey)
 [<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/nebula/preview.gif" width="176" alt="Nebula" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/nebula)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/octgrams/preview.gif" width="176" alt="Octgrams" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/octgrams)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/remnant/preview.gif" width="176" alt="Remnant" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/remnant)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/singularity/preview.gif" width="176" alt="Singularity" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/singularity)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/space_jewels/preview.gif" width="176" alt="Space Jewels" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/space_jewels)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/star_nest/preview.gif" width="176" alt="Star Nest" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/star_nest)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/sunset/preview.gif" width="176" alt="Sunset" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/sunset)
+[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/temple/preview.gif" width="176" alt="Temple" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/temple)
 
 Fragment shaders ready for [`romantic_shader_widget`](https://pub.dev/packages/romantic_shader_widget): see [romantic_project_shader_files](https://github.com/minhhung2556/romantic_project_shader_files).
 
@@ -108,32 +120,24 @@ Download counts above are the last 30 days, straight from pub.dev and npm. Profi
 
 ### 🤝 &nbsp; Open-source contributions
 
-Public repositories only, as of 16 Dec 2026: **1 merged PR, 5 open PRs, 11 closed PRs, 10 issues, across 14 repositories.**
+Public repositories only.
 
-**Pull requests**
-
-| Repository | Change | PR | Status |
-| --- | --- | --- | --- |
-| [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) ![stars](https://img.shields.io/github/stars/stickerdaniel/linkedin-mcp-server?style=flat) | Cursor plugin support | [#1268](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1268) | ✅ Merged |
-| [vietqr/vietqr-node](https://github.com/vietqr/vietqr-node) ![stars](https://img.shields.io/github/stars/vietqr/vietqr-node?style=flat) | Reject input that produces an unreadable QR text | [#7](https://github.com/vietqr/vietqr-node/pull/7) | 🟢 Open |
-| [pnnbao97/VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) ![stars](https://img.shields.io/github/stars/pnnbao97/VieNeu-TTS?style=flat) | API speed, lead-in, stitch and warm `say` CLI | [#237](https://github.com/pnnbao97/VieNeu-TTS/pull/237) | 🟢 Open |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ![stars](https://img.shields.io/github/stars/milind-soni/OpenMausBot?style=flat) | Run the dev commands in an isolated profile | [#9646](https://github.com/milind-soni/OpenMausBot/pull/9646) | 🟢 Open |
-| [dnfield/flutter_svg](https://github.com/dnfield/flutter_svg) ![stars](https://img.shields.io/github/stars/dnfield/flutter_svg?style=flat) | Error handling enhancement | [#1104](https://github.com/dnfield/flutter_svg/pull/1104) | 🟢 Open |
-| [dnfield/vector_graphics](https://github.com/dnfield/vector_graphics) ![stars](https://img.shields.io/github/stars/dnfield/vector_graphics?style=flat) | Error handling enhancement | [#258](https://github.com/dnfield/vector_graphics/pull/258) | 🟢 Open |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ![stars](https://img.shields.io/github/stars/JuliusBrussee/caveman?style=flat) | Cursor native setup, tool-dedupe hooks, AGENTS.md fix, docs (5 PRs) | [#1122](https://github.com/JuliusBrussee/caveman/pull/1122), [#1213](https://github.com/JuliusBrussee/caveman/pull/1213), [#1267](https://github.com/JuliusBrussee/caveman/pull/1267), [#1268](https://github.com/JuliusBrussee/caveman/pull/1268), [#1411](https://github.com/JuliusBrussee/caveman/pull/1411) | Closed |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ![stars](https://img.shields.io/github/stars/milind-soni/OpenMausBot?style=flat) | TTS lead-in padding, local-inject attribution header (2 PRs) | [#8341](https://github.com/milind-soni/OpenMausBot/pull/8341), [#8340](https://github.com/milind-soni/OpenMausBot/pull/8340) | Closed |
-| [flutter/packages](https://github.com/flutter/packages) ![stars](https://img.shields.io/github/stars/flutter/packages?style=flat) | Error handling in `flutter_svg` and `vector_graphics` (3 PRs) | [#8016](https://github.com/flutter/packages/pull/8016), [#8061](https://github.com/flutter/packages/pull/8061), [#8062](https://github.com/flutter/packages/pull/8062) | Closed |
-| [ScerIO/packages.flutter](https://github.com/ScerIO/packages.flutter) ![stars](https://img.shields.io/github/stars/ScerIO/packages.flutter?style=flat) | Fully custom document view | [#212](https://github.com/ScerIO/packages.flutter/pull/212) | Closed |
-
-**Issues reported**
-
-| Repository | Issues |
+| Repository | Changes |
 | --- | --- |
-| [flutter/flutter](https://github.com/flutter/flutter) ![stars](https://img.shields.io/github/stars/flutter/flutter?style=flat) | [#19865](https://github.com/flutter/flutter/issues/19865), [#40236](https://github.com/flutter/flutter/issues/40236), [#41388](https://github.com/flutter/flutter/issues/41388) |
-| [libgdx/libgdx](https://github.com/libgdx/libgdx) ![stars](https://img.shields.io/github/stars/libgdx/libgdx?style=flat) | [#1477](https://github.com/libgdx/libgdx/issues/1477), [#2496](https://github.com/libgdx/libgdx/issues/2496), [#2716](https://github.com/libgdx/libgdx/issues/2716), [#2815](https://github.com/libgdx/libgdx/issues/2815) |
-| [pichillilorenzo/flutter_inappwebview](https://github.com/pichillilorenzo/flutter_inappwebview) ![stars](https://img.shields.io/github/stars/pichillilorenzo/flutter_inappwebview?style=flat) | [#1857](https://github.com/pichillilorenzo/flutter_inappwebview/issues/1857) |
-| [microsoft/vscode-react-native](https://github.com/microsoft/vscode-react-native) ![stars](https://img.shields.io/github/stars/microsoft/vscode-react-native?style=flat) | [#435](https://github.com/microsoft/vscode-react-native/issues/435) |
-| [leecade/react-native-swiper](https://github.com/leecade/react-native-swiper) ![stars](https://img.shields.io/github/stars/leecade/react-native-swiper?style=flat) | [#387](https://github.com/leecade/react-native-swiper/issues/387) |
+| [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) ![stars](https://img.shields.io/github/stars/stickerdaniel/linkedin-mcp-server?style=flat) | Cursor plugin support for the LinkedIn MCP server (merged). |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ![stars](https://img.shields.io/github/stars/JuliusBrussee/caveman?style=flat) | Cursor native setup, tool-dedupe hooks, an AGENTS.md fix and docs cleanup. |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ![stars](https://img.shields.io/github/stars/milind-soni/OpenMausBot?style=flat) | Isolated profile for dev commands, TTS lead-in padding, local-inject attribution header. |
+| [pnnbao97/VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) ![stars](https://img.shields.io/github/stars/pnnbao97/VieNeu-TTS?style=flat) | API speed, lead-in and stitching options, plus a warm `say` CLI. |
+| [vietqr/vietqr-node](https://github.com/vietqr/vietqr-node) ![stars](https://img.shields.io/github/stars/vietqr/vietqr-node?style=flat) | Reject input that produces an unreadable QR text. |
+| [flutter/packages](https://github.com/flutter/packages) ![stars](https://img.shields.io/github/stars/flutter/packages?style=flat) | Better error handling in `flutter_svg` and `vector_graphics`. |
+| [dnfield/flutter_svg](https://github.com/dnfield/flutter_svg) ![stars](https://img.shields.io/github/stars/dnfield/flutter_svg?style=flat) | Error handling enhancement. |
+| [dnfield/vector_graphics](https://github.com/dnfield/vector_graphics) ![stars](https://img.shields.io/github/stars/dnfield/vector_graphics?style=flat) | Error handling enhancement. |
+| [ScerIO/packages.flutter](https://github.com/ScerIO/packages.flutter) ![stars](https://img.shields.io/github/stars/ScerIO/packages.flutter?style=flat) | Fully custom document view. |
+| [flutter/flutter](https://github.com/flutter/flutter) ![stars](https://img.shields.io/github/stars/flutter/flutter?style=flat) | Bug reports: Dart VM init error, two web build and run failures. |
+| [libgdx/libgdx](https://github.com/libgdx/libgdx) ![stars](https://img.shields.io/github/stars/libgdx/libgdx?style=flat) | Bug reports: NinePatch padding, virtual keyboard for text fields, slow external GPU, parallel actions. |
+| [pichillilorenzo/flutter_inappwebview](https://github.com/pichillilorenzo/flutter_inappwebview) ![stars](https://img.shields.io/github/stars/pichillilorenzo/flutter_inappwebview?style=flat) | Bug report: `AbstractMethodError` crash on Android. |
+| [microsoft/vscode-react-native](https://github.com/microsoft/vscode-react-native) ![stars](https://img.shields.io/github/stars/microsoft/vscode-react-native?style=flat) | Bug report: Android debugging not working. |
+| [leecade/react-native-swiper](https://github.com/leecade/react-native-swiper) ![stars](https://img.shields.io/github/stars/leecade/react-native-swiper?style=flat) | Bug report: dots hidden when the screen has navigation. |
 
 <br />
 
