@@ -37,6 +37,7 @@ I've built mobile apps used by millions, and I keep making the IT community a li
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_login_template/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_login_template)
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_bloom_strip/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_bloom_strip)
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_lens_wall/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_lens_wall)
+[<img src="https://github.com/minhhung2556/romantic_project_flutter_ring_carousel/raw/main/demo.gif" width="176" />](https://pub.dev/packages/flutter_ring_carousel)
 [<img src="https://github.com/minhhung2556/romantic_project_react_bloom_strip/raw/main/demo.gif" width="176" />](https://www.npmjs.com/package/react-bloom-strip)
 [<img src="https://github.com/minhhung2556/romantic_project_react_lens_wall/raw/main/demo.gif" width="176" />](https://www.npmjs.com/package/react-lens-wall)
 
