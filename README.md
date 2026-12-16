@@ -108,7 +108,7 @@ Download counts above are the last 30 days, straight from pub.dev and npm. Profi
 
 ### 🤝 &nbsp; Open-source contributions
 
-Public repositories only, as of 16 Dec 2026: **1 merged PR, 5 open PRs, 11 closed PRs, 10 issues in 7 repositories.**
+Public repositories only, as of 16 Dec 2026: **1 merged PR, 5 open PRs, 11 closed PRs, 10 issues, across 14 repositories.**
 
 **Pull requests**
 
