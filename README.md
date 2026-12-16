@@ -24,53 +24,61 @@ I've built mobile apps used by millions, and I keep making the IT community a li
 
 **UI widgets**
 
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_add_to_cart_button/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_add_to_cart_button)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_story_list/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_story_list)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_horizontal_date_picker/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_horizontal_date_picker)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_rating_stars/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_rating_stars)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_round_slider/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_round_slider)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_circle_chart/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_circle_chart)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_collapsing_toolbar/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_collapsing_toolbar)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_folding_card/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_folding_card)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_animated_barcode_scanner/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_animated_barcode_scanner)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_horizontal_featured_list/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_horizontal_featured_list)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_login_template/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_login_template)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_bloom_strip/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_bloom_strip)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_lens_wall/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_lens_wall)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_ring_carousel/raw/main/demo.gif" width="176" />](https://pub.dev/packages/flutter_ring_carousel)
-[<img src="https://github.com/minhhung2556/romantic_project_react_bloom_strip/raw/main/demo.gif" width="176" />](https://www.npmjs.com/package/react-bloom-strip)
-[<img src="https://github.com/minhhung2556/romantic_project_react_lens_wall/raw/main/demo.gif" width="176" />](https://www.npmjs.com/package/react-lens-wall)
+<p align="center"><a href="https://pub.dev/packages/flutter_story_list"><img src="https://github.com/minhhung2556/romantic_project_flutter_story_list/raw/master/demo.gif" height="150" alt="Story List" /></a>
+<a href="https://pub.dev/packages/flutter_horizontal_featured_list"><img src="https://github.com/minhhung2556/romantic_project_flutter_horizontal_featured_list/raw/master/demo.gif" height="150" alt="Horizontal Featured List" /></a></p>
+
+<p align="center"><a href="https://pub.dev/packages/flutter_add_to_cart_button"><img src="https://github.com/minhhung2556/romantic_project_flutter_add_to_cart_button/raw/master/demo.gif" height="150" alt="Add to Cart Button" /></a>
+<a href="https://pub.dev/packages/flutter_bloom_strip"><img src="https://github.com/minhhung2556/romantic_project_flutter_bloom_strip/raw/master/demo.gif" height="150" alt="Bloom Strip" /></a></p>
+
+<p align="center"><a href="https://pub.dev/packages/flutter_ring_carousel"><img src="https://github.com/minhhung2556/romantic_project_flutter_ring_carousel/raw/main/demo.gif" height="150" alt="Ring Carousel" /></a>
+<a href="https://www.npmjs.com/package/react-bloom-strip"><img src="https://github.com/minhhung2556/romantic_project_react_bloom_strip/raw/main/demo.gif" height="150" alt="React Bloom Strip" /></a>
+<a href="https://www.npmjs.com/package/react-lens-wall"><img src="https://github.com/minhhung2556/romantic_project_react_lens_wall/raw/main/demo.gif" height="150" alt="React Lens Wall" /></a></p>
+
+<p align="center"><a href="https://pub.dev/packages/flutter_animated_barcode_scanner"><img src="https://github.com/minhhung2556/romantic_project_flutter_animated_barcode_scanner/raw/master/demo.gif" height="300" alt="Animated Barcode Scanner" /></a>
+<a href="https://pub.dev/packages/flutter_collapsing_toolbar"><img src="https://github.com/minhhung2556/romantic_project_flutter_collapsing_toolbar/raw/master/demo.gif" height="300" alt="Collapsing Toolbar" /></a>
+<a href="https://pub.dev/packages/flutter_folding_card"><img src="https://github.com/minhhung2556/romantic_project_flutter_folding_card/raw/master/demo.gif" height="300" alt="Folding Card" /></a>
+<a href="https://pub.dev/packages/flutter_rating_stars"><img src="https://github.com/minhhung2556/romantic_project_flutter_rating_stars/raw/master/demo.gif" height="300" alt="Rating Stars" /></a>
+<a href="https://pub.dev/packages/flutter_round_slider"><img src="https://github.com/minhhung2556/romantic_project_flutter_round_slider/raw/master/demo.gif" height="300" alt="Round Slider" /></a></p>
+
+<p align="center"><a href="https://pub.dev/packages/flutter_login_template"><img src="https://github.com/minhhung2556/romantic_project_flutter_login_template/raw/master/demo.gif" height="300" alt="Login Template" /></a>
+<a href="https://pub.dev/packages/flutter_circle_chart"><img src="https://github.com/minhhung2556/romantic_project_flutter_circle_chart/raw/master/demo.gif" height="300" alt="Circle Chart" /></a>
+<a href="https://pub.dev/packages/flutter_lens_wall"><img src="https://github.com/minhhung2556/romantic_project_flutter_lens_wall/raw/master/demo.gif" height="300" alt="Lens Wall" /></a>
+<a href="https://pub.dev/packages/flutter_horizontal_date_picker"><img src="https://github.com/minhhung2556/romantic_project_flutter_horizontal_date_picker/raw/master/demo.gif" height="300" alt="Horizontal Date Picker" /></a></p>
 
 **Animation and effects**
 
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_bouncing_text/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_bouncing_text)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_jelly_tab_bar/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_jelly_tab_bar)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_fractal/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_fractal)
-[<img src="https://raw.githubusercontent.com/minhhung2556/minhhung2556/master/netflix.gif" width="176" />](https://minhhung2556.medium.com/romantic-project-how-to-create-the-netflix-logo-animation-in-flutter-ae20b40d6a7f)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_agent_cursors/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_agent_cursors)
-[<img src="https://github.com/minhhung2556/romantic_project_flutter_motion_gate/raw/main/demo.gif" width="176" />](https://pub.dev/packages/flutter_motion_gate)
+<p align="center"><a href="https://minhhung2556.medium.com/romantic-project-how-to-create-the-netflix-logo-animation-in-flutter-ae20b40d6a7f"><img src="https://raw.githubusercontent.com/minhhung2556/minhhung2556/master/netflix.gif" height="240" alt="Netflix Logo Animation" /></a>
+<a href="https://pub.dev/packages/flutter_fractal"><img src="https://github.com/minhhung2556/romantic_project_flutter_fractal/raw/master/demo.gif" height="240" alt="Fractal" /></a>
+<a href="https://pub.dev/packages/flutter_jelly_tab_bar"><img src="https://github.com/minhhung2556/romantic_project_flutter_jelly_tab_bar/raw/master/demo.gif" height="240" alt="Jelly Tab Bar" /></a></p>
+
+<p align="center"><a href="https://pub.dev/packages/flutter_bouncing_text"><img src="https://github.com/minhhung2556/romantic_project_flutter_bouncing_text/raw/master/demo.gif" height="240" alt="Bouncing Text" /></a>
+<a href="https://pub.dev/packages/flutter_agent_cursors"><img src="https://github.com/minhhung2556/romantic_project_flutter_agent_cursors/raw/master/demo.gif" height="240" alt="Agent Cursors" /></a>
+<a href="https://pub.dev/packages/flutter_motion_gate"><img src="https://github.com/minhhung2556/romantic_project_flutter_motion_gate/raw/main/demo.gif" height="240" alt="Motion Gate" /></a></p>
 
 **Shaders**
 
-[<img src="https://github.com/minhhung2556/romantic_project_shader_widget/raw/main/demo.gif" width="176" />](https://pub.dev/packages/romantic_shader_widget)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/2d_cloud/preview.gif" width="176" alt="2D Cloud" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/2d_cloud)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/fire/preview.gif" width="176" alt="Fire" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/fire)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/fractal_thing/preview.gif" width="176" alt="Fractal Thing" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/fractal_thing)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/geodesic_tiling/preview.gif" width="176" alt="Geodesic Tiling" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/geodesic_tiling)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/glass_field/preview.gif" width="176" alt="Glass Field" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/glass_field)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/jello_lights/preview.gif" width="176" alt="Jello Lights" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/jello_lights)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/liquid_glass/preview.gif" width="176" alt="Liquid Glass" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/liquid_glass)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/luminescence/preview.gif" width="176" alt="Luminescence" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/luminescence)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/matrix/preview.gif" width="176" alt="Matrix" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/matrix)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/menger_journey/preview.gif" width="176" alt="Menger Journey" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/menger_journey)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/nebula/preview.gif" width="176" alt="Nebula" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/nebula)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/octgrams/preview.gif" width="176" alt="Octgrams" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/octgrams)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/remnant/preview.gif" width="176" alt="Remnant" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/remnant)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/singularity/preview.gif" width="176" alt="Singularity" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/singularity)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/space_jewels/preview.gif" width="176" alt="Space Jewels" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/space_jewels)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/star_nest/preview.gif" width="176" alt="Star Nest" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/star_nest)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/sunset/preview.gif" width="176" alt="Sunset" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/sunset)
-[<img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/temple/preview.gif" width="176" alt="Temple" />](https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/temple)
+<p align="center"><a href="https://pub.dev/packages/romantic_shader_widget"><img src="https://github.com/minhhung2556/romantic_project_shader_widget/raw/main/demo.gif" height="300" alt="Romantic Shader Widget" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/2d_cloud"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/2d_cloud/preview.gif" height="300" alt="2D Cloud" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/fire"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/fire/preview.gif" height="300" alt="Fire" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/fractal_thing"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/fractal_thing/preview.gif" height="300" alt="Fractal Thing" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/geodesic_tiling"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/geodesic_tiling/preview.gif" height="300" alt="Geodesic Tiling" /></a></p>
+
+<p align="center"><a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/glass_field"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/glass_field/preview.gif" height="300" alt="Glass Field" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/jello_lights"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/jello_lights/preview.gif" height="300" alt="Jello Lights" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/liquid_glass"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/liquid_glass/preview.gif" height="300" alt="Liquid Glass" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/luminescence"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/luminescence/preview.gif" height="300" alt="Luminescence" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/matrix"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/matrix/preview.gif" height="300" alt="Matrix" /></a></p>
+
+<p align="center"><a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/menger_journey"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/menger_journey/preview.gif" height="300" alt="Menger Journey" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/nebula"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/nebula/preview.gif" height="300" alt="Nebula" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/octgrams"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/octgrams/preview.gif" height="300" alt="Octgrams" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/remnant"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/remnant/preview.gif" height="300" alt="Remnant" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/singularity"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/singularity/preview.gif" height="300" alt="Singularity" /></a></p>
+
+<p align="center"><a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/space_jewels"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/space_jewels/preview.gif" height="300" alt="Space Jewels" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/star_nest"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/star_nest/preview.gif" height="300" alt="Star Nest" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/sunset"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/sunset/preview.gif" height="300" alt="Sunset" /></a>
+<a href="https://github.com/minhhung2556/romantic_project_shader_files/tree/main/shaders/temple"><img src="https://github.com/minhhung2556/romantic_project_shader_files/raw/main/shaders/temple/preview.gif" height="300" alt="Temple" /></a></p>
 
 Fragment shaders ready for [`romantic_shader_widget`](https://pub.dev/packages/romantic_shader_widget): see [romantic_project_shader_files](https://github.com/minhhung2556/romantic_project_shader_files).
 
