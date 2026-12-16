@@ -65,40 +65,63 @@ Fragment shaders ready for [`romantic_shader_widget`](https://pub.dev/packages/r
 
 ### 📦 &nbsp; Packages on pub.dev
 
-| Package | Version, likes, points |
-| --- | --- |
-| `flutter_add_to_cart_button` | [![pub](https://img.shields.io/pub/v/flutter_add_to_cart_button?label=pub)](https://pub.dev/packages/flutter_add_to_cart_button) ![likes](https://img.shields.io/pub/likes/flutter_add_to_cart_button) ![points](https://img.shields.io/pub/points/flutter_add_to_cart_button) |
-| `flutter_agent_cursors` | [![pub](https://img.shields.io/pub/v/flutter_agent_cursors?label=pub)](https://pub.dev/packages/flutter_agent_cursors) ![likes](https://img.shields.io/pub/likes/flutter_agent_cursors) ![points](https://img.shields.io/pub/points/flutter_agent_cursors) |
-| `flutter_animated_barcode_scanner` | [![pub](https://img.shields.io/pub/v/flutter_animated_barcode_scanner?label=pub)](https://pub.dev/packages/flutter_animated_barcode_scanner) ![likes](https://img.shields.io/pub/likes/flutter_animated_barcode_scanner) ![points](https://img.shields.io/pub/points/flutter_animated_barcode_scanner) |
-| `flutter_bloom_strip` | [![pub](https://img.shields.io/pub/v/flutter_bloom_strip?label=pub)](https://pub.dev/packages/flutter_bloom_strip) ![likes](https://img.shields.io/pub/likes/flutter_bloom_strip) ![points](https://img.shields.io/pub/points/flutter_bloom_strip) |
-| `flutter_bouncing_text` | [![pub](https://img.shields.io/pub/v/flutter_bouncing_text?label=pub)](https://pub.dev/packages/flutter_bouncing_text) ![likes](https://img.shields.io/pub/likes/flutter_bouncing_text) ![points](https://img.shields.io/pub/points/flutter_bouncing_text) |
-| `flutter_circle_chart` | [![pub](https://img.shields.io/pub/v/flutter_circle_chart?label=pub)](https://pub.dev/packages/flutter_circle_chart) ![likes](https://img.shields.io/pub/likes/flutter_circle_chart) ![points](https://img.shields.io/pub/points/flutter_circle_chart) |
-| `flutter_collapsing_toolbar` | [![pub](https://img.shields.io/pub/v/flutter_collapsing_toolbar?label=pub)](https://pub.dev/packages/flutter_collapsing_toolbar) ![likes](https://img.shields.io/pub/likes/flutter_collapsing_toolbar) ![points](https://img.shields.io/pub/points/flutter_collapsing_toolbar) |
-| `flutter_folding_card` | [![pub](https://img.shields.io/pub/v/flutter_folding_card?label=pub)](https://pub.dev/packages/flutter_folding_card) ![likes](https://img.shields.io/pub/likes/flutter_folding_card) ![points](https://img.shields.io/pub/points/flutter_folding_card) |
-| `flutter_fractal` | [![pub](https://img.shields.io/pub/v/flutter_fractal?label=pub)](https://pub.dev/packages/flutter_fractal) ![likes](https://img.shields.io/pub/likes/flutter_fractal) ![points](https://img.shields.io/pub/points/flutter_fractal) |
-| `flutter_horizontal_date_picker` | [![pub](https://img.shields.io/pub/v/flutter_horizontal_date_picker?label=pub)](https://pub.dev/packages/flutter_horizontal_date_picker) ![likes](https://img.shields.io/pub/likes/flutter_horizontal_date_picker) ![points](https://img.shields.io/pub/points/flutter_horizontal_date_picker) |
-| `flutter_jelly_tab_bar` | [![pub](https://img.shields.io/pub/v/flutter_jelly_tab_bar?label=pub)](https://pub.dev/packages/flutter_jelly_tab_bar) ![likes](https://img.shields.io/pub/likes/flutter_jelly_tab_bar) ![points](https://img.shields.io/pub/points/flutter_jelly_tab_bar) |
-| `flutter_lens_wall` | [![pub](https://img.shields.io/pub/v/flutter_lens_wall?label=pub)](https://pub.dev/packages/flutter_lens_wall) ![likes](https://img.shields.io/pub/likes/flutter_lens_wall) ![points](https://img.shields.io/pub/points/flutter_lens_wall) |
-| `flutter_motion_gate` | [![pub](https://img.shields.io/pub/v/flutter_motion_gate?label=pub)](https://pub.dev/packages/flutter_motion_gate) ![likes](https://img.shields.io/pub/likes/flutter_motion_gate) ![points](https://img.shields.io/pub/points/flutter_motion_gate) |
-| `flutter_rating_stars` | [![pub](https://img.shields.io/pub/v/flutter_rating_stars?label=pub)](https://pub.dev/packages/flutter_rating_stars) ![likes](https://img.shields.io/pub/likes/flutter_rating_stars) ![points](https://img.shields.io/pub/points/flutter_rating_stars) |
-| `flutter_round_slider` | [![pub](https://img.shields.io/pub/v/flutter_round_slider?label=pub)](https://pub.dev/packages/flutter_round_slider) ![likes](https://img.shields.io/pub/likes/flutter_round_slider) ![points](https://img.shields.io/pub/points/flutter_round_slider) |
-| `flutter_story_list` | [![pub](https://img.shields.io/pub/v/flutter_story_list?label=pub)](https://pub.dev/packages/flutter_story_list) ![likes](https://img.shields.io/pub/likes/flutter_story_list) ![points](https://img.shields.io/pub/points/flutter_story_list) |
-| `romantic_shader_widget` | [![pub](https://img.shields.io/pub/v/romantic_shader_widget?label=pub)](https://pub.dev/packages/romantic_shader_widget) ![likes](https://img.shields.io/pub/likes/romantic_shader_widget) ![points](https://img.shields.io/pub/points/romantic_shader_widget) |
+| Package | Version | Downloads | Likes | Points |
+| --- | --- | --- | --- | --- |
+| `flutter_add_to_cart_button` | [![pub](https://img.shields.io/pub/v/flutter_add_to_cart_button?label=pub)](https://pub.dev/packages/flutter_add_to_cart_button) | ![downloads](https://img.shields.io/pub/dm/flutter_add_to_cart_button) | ![likes](https://img.shields.io/pub/likes/flutter_add_to_cart_button) | ![points](https://img.shields.io/pub/points/flutter_add_to_cart_button) |
+| `flutter_agent_cursors` | [![pub](https://img.shields.io/pub/v/flutter_agent_cursors?label=pub)](https://pub.dev/packages/flutter_agent_cursors) | ![downloads](https://img.shields.io/pub/dm/flutter_agent_cursors) | ![likes](https://img.shields.io/pub/likes/flutter_agent_cursors) | ![points](https://img.shields.io/pub/points/flutter_agent_cursors) |
+| `flutter_animated_barcode_scanner` | [![pub](https://img.shields.io/pub/v/flutter_animated_barcode_scanner?label=pub)](https://pub.dev/packages/flutter_animated_barcode_scanner) | ![downloads](https://img.shields.io/pub/dm/flutter_animated_barcode_scanner) | ![likes](https://img.shields.io/pub/likes/flutter_animated_barcode_scanner) | ![points](https://img.shields.io/pub/points/flutter_animated_barcode_scanner) |
+| `flutter_bloom_strip` | [![pub](https://img.shields.io/pub/v/flutter_bloom_strip?label=pub)](https://pub.dev/packages/flutter_bloom_strip) | ![downloads](https://img.shields.io/pub/dm/flutter_bloom_strip) | ![likes](https://img.shields.io/pub/likes/flutter_bloom_strip) | ![points](https://img.shields.io/pub/points/flutter_bloom_strip) |
+| `flutter_bouncing_text` | [![pub](https://img.shields.io/pub/v/flutter_bouncing_text?label=pub)](https://pub.dev/packages/flutter_bouncing_text) | ![downloads](https://img.shields.io/pub/dm/flutter_bouncing_text) | ![likes](https://img.shields.io/pub/likes/flutter_bouncing_text) | ![points](https://img.shields.io/pub/points/flutter_bouncing_text) |
+| `flutter_circle_chart` | [![pub](https://img.shields.io/pub/v/flutter_circle_chart?label=pub)](https://pub.dev/packages/flutter_circle_chart) | ![downloads](https://img.shields.io/pub/dm/flutter_circle_chart) | ![likes](https://img.shields.io/pub/likes/flutter_circle_chart) | ![points](https://img.shields.io/pub/points/flutter_circle_chart) |
+| `flutter_collapsing_toolbar` | [![pub](https://img.shields.io/pub/v/flutter_collapsing_toolbar?label=pub)](https://pub.dev/packages/flutter_collapsing_toolbar) | ![downloads](https://img.shields.io/pub/dm/flutter_collapsing_toolbar) | ![likes](https://img.shields.io/pub/likes/flutter_collapsing_toolbar) | ![points](https://img.shields.io/pub/points/flutter_collapsing_toolbar) |
+| `flutter_folding_card` | [![pub](https://img.shields.io/pub/v/flutter_folding_card?label=pub)](https://pub.dev/packages/flutter_folding_card) | ![downloads](https://img.shields.io/pub/dm/flutter_folding_card) | ![likes](https://img.shields.io/pub/likes/flutter_folding_card) | ![points](https://img.shields.io/pub/points/flutter_folding_card) |
+| `flutter_fractal` | [![pub](https://img.shields.io/pub/v/flutter_fractal?label=pub)](https://pub.dev/packages/flutter_fractal) | ![downloads](https://img.shields.io/pub/dm/flutter_fractal) | ![likes](https://img.shields.io/pub/likes/flutter_fractal) | ![points](https://img.shields.io/pub/points/flutter_fractal) |
+| `flutter_horizontal_date_picker` | [![pub](https://img.shields.io/pub/v/flutter_horizontal_date_picker?label=pub)](https://pub.dev/packages/flutter_horizontal_date_picker) | ![downloads](https://img.shields.io/pub/dm/flutter_horizontal_date_picker) | ![likes](https://img.shields.io/pub/likes/flutter_horizontal_date_picker) | ![points](https://img.shields.io/pub/points/flutter_horizontal_date_picker) |
+| `flutter_jelly_tab_bar` | [![pub](https://img.shields.io/pub/v/flutter_jelly_tab_bar?label=pub)](https://pub.dev/packages/flutter_jelly_tab_bar) | ![downloads](https://img.shields.io/pub/dm/flutter_jelly_tab_bar) | ![likes](https://img.shields.io/pub/likes/flutter_jelly_tab_bar) | ![points](https://img.shields.io/pub/points/flutter_jelly_tab_bar) |
+| `flutter_lens_wall` | [![pub](https://img.shields.io/pub/v/flutter_lens_wall?label=pub)](https://pub.dev/packages/flutter_lens_wall) | ![downloads](https://img.shields.io/pub/dm/flutter_lens_wall) | ![likes](https://img.shields.io/pub/likes/flutter_lens_wall) | ![points](https://img.shields.io/pub/points/flutter_lens_wall) |
+| `flutter_motion_gate` | [![pub](https://img.shields.io/pub/v/flutter_motion_gate?label=pub)](https://pub.dev/packages/flutter_motion_gate) | ![downloads](https://img.shields.io/pub/dm/flutter_motion_gate) | ![likes](https://img.shields.io/pub/likes/flutter_motion_gate) | ![points](https://img.shields.io/pub/points/flutter_motion_gate) |
+| `flutter_rating_stars` | [![pub](https://img.shields.io/pub/v/flutter_rating_stars?label=pub)](https://pub.dev/packages/flutter_rating_stars) | ![downloads](https://img.shields.io/pub/dm/flutter_rating_stars) | ![likes](https://img.shields.io/pub/likes/flutter_rating_stars) | ![points](https://img.shields.io/pub/points/flutter_rating_stars) |
+| `flutter_round_slider` | [![pub](https://img.shields.io/pub/v/flutter_round_slider?label=pub)](https://pub.dev/packages/flutter_round_slider) | ![downloads](https://img.shields.io/pub/dm/flutter_round_slider) | ![likes](https://img.shields.io/pub/likes/flutter_round_slider) | ![points](https://img.shields.io/pub/points/flutter_round_slider) |
+| `flutter_story_list` | [![pub](https://img.shields.io/pub/v/flutter_story_list?label=pub)](https://pub.dev/packages/flutter_story_list) | ![downloads](https://img.shields.io/pub/dm/flutter_story_list) | ![likes](https://img.shields.io/pub/likes/flutter_story_list) | ![points](https://img.shields.io/pub/points/flutter_story_list) |
+| `romantic_shader_widget` | [![pub](https://img.shields.io/pub/v/romantic_shader_widget?label=pub)](https://pub.dev/packages/romantic_shader_widget) | ![downloads](https://img.shields.io/pub/dm/romantic_shader_widget) | ![likes](https://img.shields.io/pub/likes/romantic_shader_widget) | ![points](https://img.shields.io/pub/points/romantic_shader_widget) |
 
 <br />
 
 ### 📦 &nbsp; Packages on npm
 
-| Package | Version, downloads |
-| --- | --- |
-| `react-bloom-strip` | [![npm](https://img.shields.io/npm/v/react-bloom-strip?label=npm)](https://www.npmjs.com/package/react-bloom-strip) ![downloads](https://img.shields.io/npm/dm/react-bloom-strip) |
-| `react-lens-wall` | [![npm](https://img.shields.io/npm/v/react-lens-wall?label=npm)](https://www.npmjs.com/package/react-lens-wall) ![downloads](https://img.shields.io/npm/dm/react-lens-wall) |
+| Package | Version | Downloads |
+| --- | --- | --- |
+| `react-bloom-strip` | [![npm](https://img.shields.io/npm/v/react-bloom-strip?label=npm)](https://www.npmjs.com/package/react-bloom-strip) | ![downloads](https://img.shields.io/npm/dm/react-bloom-strip) |
+| `react-lens-wall` | [![npm](https://img.shields.io/npm/v/react-lens-wall?label=npm)](https://www.npmjs.com/package/react-lens-wall) | ![downloads](https://img.shields.io/npm/dm/react-lens-wall) |
 
 <br />
 
-### 🔗 &nbsp; Reference links
+### 📊 &nbsp; In numbers
 
-- [<img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Dart-logo.png" width="26px" /> Pub.dev](https://pub.dev/publishers/romanticdeveloper.com/packages)
-- [<img src="https://cdn3.iconfinder.com/data/icons/social-media-2285/1151/Medium_logo_-_black-512.png" width="26px" /> Medium](https://romanticdeveloper.medium.com/)
-- [<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" width="26px" /> LinkedIn](https://www.linkedin.com/in/hungldm/)
-- [<img src="https://lh3.googleusercontent.com/0rpHlrX8IG77awQMuUZpQ0zGWT7HRYtpncsuRnFo6V3c8Lh2hPjXnEuhDDd-OsLz1vua4ld2rlUYFAaBYk-rZCODmi2eJlwUEVsZgg" width="26px" /> Email](mailto:minhhung2556@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=minhhung2556&label=Profile+views&style=flat&color=blue)
+![Followers](https://img.shields.io/github/followers/minhhung2556?style=flat)
+![Stars](https://img.shields.io/github/stars/minhhung2556?affiliations=OWNER&style=flat)
+![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fminhhung2556&query=%24.public_repos&label=Public%20repos&style=flat)
+![GitHub since](https://img.shields.io/badge/GitHub%20since-2013-blue?style=flat)
+
+Download counts above are the last 30 days, straight from pub.dev and npm. Profile views count from 16 Dec 2026, because GitHub does not expose its own number.
+
+### 🤝 &nbsp; Open-source contributions
+
+As of 16 Dec 2026, public repositories only.
+
+| Where | What | Link |
+| --- | --- | --- |
+| [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) ![stars](https://img.shields.io/github/stars/stickerdaniel/linkedin-mcp-server?style=flat) | 1 merged pull request: Cursor plugin support | [PR #1268](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1268) |
+| [libgdx/libgdx](https://github.com/libgdx/libgdx) ![stars](https://img.shields.io/github/stars/libgdx/libgdx?style=flat) | 4 issues reported | [all](https://github.com/libgdx/libgdx/issues?q=author%3Aminhhung2556) |
+| [flutter/flutter](https://github.com/flutter/flutter) ![stars](https://img.shields.io/github/stars/flutter/flutter?style=flat) | 3 issues reported | [all](https://github.com/flutter/flutter/issues?q=author%3Aminhhung2556) |
+| flutter_inappwebview, react-native-swiper, vscode-react-native | 1 issue each | [search](https://github.com/search?q=author%3Aminhhung2556+is%3Aissue+is%3Apublic&type=issues) |
+
+<br />
+
+### 🔗 &nbsp; Find me
+
+| | | |
+| --- | --- | --- |
+| [<img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Dart-logo.png" width="22px" /> Pub.dev](https://pub.dev/publishers/romanticdeveloper.com/packages) | [<img src="https://cdn3.iconfinder.com/data/icons/social-media-2285/1151/Medium_logo_-_black-512.png" width="22px" /> Medium](https://romanticdeveloper.medium.com/) | [<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" width="22px" /> LinkedIn](https://www.linkedin.com/in/hungldm/) |
+| [<img src="https://lh3.googleusercontent.com/0rpHlrX8IG77awQMuUZpQ0zGWT7HRYtpncsuRnFo6V3c8Lh2hPjXnEuhDDd-OsLz1vua4ld2rlUYFAaBYk-rZCODmi2eJlwUEVsZgg" width="22px" /> Email](mailto:minhhung2556@gmail.com) | [🌐 Website](https://romanticdeveloper.com) | [<img src="https://cdn.simpleicons.org/npm" width="22px" /> npm](https://www.npmjs.com/~romanticdeveloper) |
