@@ -108,14 +108,32 @@ Download counts above are the last 30 days, straight from pub.dev and npm. Profi
 
 ### 🤝 &nbsp; Open-source contributions
 
-As of 16 Dec 2026, public repositories only.
+Public repositories only, as of 16 Dec 2026: **1 merged PR, 5 open PRs, 11 closed PRs, 10 issues in 7 repositories.**
 
-| Where | What | Link |
-| --- | --- | --- |
-| [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) ![stars](https://img.shields.io/github/stars/stickerdaniel/linkedin-mcp-server?style=flat) | 1 merged pull request: Cursor plugin support | [PR #1268](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1268) |
-| [libgdx/libgdx](https://github.com/libgdx/libgdx) ![stars](https://img.shields.io/github/stars/libgdx/libgdx?style=flat) | 4 issues reported | [all](https://github.com/libgdx/libgdx/issues?q=author%3Aminhhung2556) |
-| [flutter/flutter](https://github.com/flutter/flutter) ![stars](https://img.shields.io/github/stars/flutter/flutter?style=flat) | 3 issues reported | [all](https://github.com/flutter/flutter/issues?q=author%3Aminhhung2556) |
-| flutter_inappwebview, react-native-swiper, vscode-react-native | 1 issue each | [search](https://github.com/search?q=author%3Aminhhung2556+is%3Aissue+is%3Apublic&type=issues) |
+**Pull requests**
+
+| Repository | Change | PR | Status |
+| --- | --- | --- | --- |
+| [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) ![stars](https://img.shields.io/github/stars/stickerdaniel/linkedin-mcp-server?style=flat) | Cursor plugin support | [#1268](https://github.com/stickerdaniel/linkedin-mcp-server/pull/1268) | ✅ Merged |
+| [vietqr/vietqr-node](https://github.com/vietqr/vietqr-node) ![stars](https://img.shields.io/github/stars/vietqr/vietqr-node?style=flat) | Reject input that produces an unreadable QR text | [#7](https://github.com/vietqr/vietqr-node/pull/7) | 🟢 Open |
+| [pnnbao97/VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) ![stars](https://img.shields.io/github/stars/pnnbao97/VieNeu-TTS?style=flat) | API speed, lead-in, stitch and warm `say` CLI | [#237](https://github.com/pnnbao97/VieNeu-TTS/pull/237) | 🟢 Open |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ![stars](https://img.shields.io/github/stars/milind-soni/OpenMausBot?style=flat) | Run the dev commands in an isolated profile | [#9646](https://github.com/milind-soni/OpenMausBot/pull/9646) | 🟢 Open |
+| [dnfield/flutter_svg](https://github.com/dnfield/flutter_svg) ![stars](https://img.shields.io/github/stars/dnfield/flutter_svg?style=flat) | Error handling enhancement | [#1104](https://github.com/dnfield/flutter_svg/pull/1104) | 🟢 Open |
+| [dnfield/vector_graphics](https://github.com/dnfield/vector_graphics) ![stars](https://img.shields.io/github/stars/dnfield/vector_graphics?style=flat) | Error handling enhancement | [#258](https://github.com/dnfield/vector_graphics/pull/258) | 🟢 Open |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ![stars](https://img.shields.io/github/stars/JuliusBrussee/caveman?style=flat) | Cursor native setup, tool-dedupe hooks, AGENTS.md fix, docs (5 PRs) | [#1122](https://github.com/JuliusBrussee/caveman/pull/1122), [#1213](https://github.com/JuliusBrussee/caveman/pull/1213), [#1267](https://github.com/JuliusBrussee/caveman/pull/1267), [#1268](https://github.com/JuliusBrussee/caveman/pull/1268), [#1411](https://github.com/JuliusBrussee/caveman/pull/1411) | Closed |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ![stars](https://img.shields.io/github/stars/milind-soni/OpenMausBot?style=flat) | TTS lead-in padding, local-inject attribution header (2 PRs) | [#8341](https://github.com/milind-soni/OpenMausBot/pull/8341), [#8340](https://github.com/milind-soni/OpenMausBot/pull/8340) | Closed |
+| [flutter/packages](https://github.com/flutter/packages) ![stars](https://img.shields.io/github/stars/flutter/packages?style=flat) | Error handling in `flutter_svg` and `vector_graphics` (3 PRs) | [#8016](https://github.com/flutter/packages/pull/8016), [#8061](https://github.com/flutter/packages/pull/8061), [#8062](https://github.com/flutter/packages/pull/8062) | Closed |
+| [ScerIO/packages.flutter](https://github.com/ScerIO/packages.flutter) ![stars](https://img.shields.io/github/stars/ScerIO/packages.flutter?style=flat) | Fully custom document view | [#212](https://github.com/ScerIO/packages.flutter/pull/212) | Closed |
+
+**Issues reported**
+
+| Repository | Issues |
+| --- | --- |
+| [flutter/flutter](https://github.com/flutter/flutter) ![stars](https://img.shields.io/github/stars/flutter/flutter?style=flat) | [#19865](https://github.com/flutter/flutter/issues/19865), [#40236](https://github.com/flutter/flutter/issues/40236), [#41388](https://github.com/flutter/flutter/issues/41388) |
+| [libgdx/libgdx](https://github.com/libgdx/libgdx) ![stars](https://img.shields.io/github/stars/libgdx/libgdx?style=flat) | [#1477](https://github.com/libgdx/libgdx/issues/1477), [#2496](https://github.com/libgdx/libgdx/issues/2496), [#2716](https://github.com/libgdx/libgdx/issues/2716), [#2815](https://github.com/libgdx/libgdx/issues/2815) |
+| [pichillilorenzo/flutter_inappwebview](https://github.com/pichillilorenzo/flutter_inappwebview) ![stars](https://img.shields.io/github/stars/pichillilorenzo/flutter_inappwebview?style=flat) | [#1857](https://github.com/pichillilorenzo/flutter_inappwebview/issues/1857) |
+| [microsoft/vscode-react-native](https://github.com/microsoft/vscode-react-native) ![stars](https://img.shields.io/github/stars/microsoft/vscode-react-native?style=flat) | [#435](https://github.com/microsoft/vscode-react-native/issues/435) |
+| [leecade/react-native-swiper](https://github.com/leecade/react-native-swiper) ![stars](https://img.shields.io/github/stars/leecade/react-native-swiper?style=flat) | [#387](https://github.com/leecade/react-native-swiper/issues/387) |
 
 <br />
 
