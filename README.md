@@ -37,6 +37,7 @@ I've built mobile apps used by millions, and I keep making the IT community a li
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_login_template/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_login_template)
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_bloom_strip/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_bloom_strip)
 [<img src="https://github.com/minhhung2556/romantic_project_flutter_lens_wall/raw/master/demo.gif" width="176" />](https://pub.dev/packages/flutter_lens_wall)
+[<img src="https://github.com/minhhung2556/romantic_project_flutter_ring_carousel/raw/main/demo.gif" width="176" />](https://pub.dev/packages/flutter_ring_carousel)
 [<img src="https://github.com/minhhung2556/romantic_project_react_bloom_strip/raw/main/demo.gif" width="176" />](https://www.npmjs.com/package/react-bloom-strip)
 [<img src="https://github.com/minhhung2556/romantic_project_react_lens_wall/raw/main/demo.gif" width="176" />](https://www.npmjs.com/package/react-lens-wall)
 
@@ -93,9 +94,11 @@ Fragment shaders ready for [`romantic_shader_widget`](https://pub.dev/packages/r
 | `flutter_lens_wall` | [![pub](https://img.shields.io/pub/v/flutter_lens_wall?label=pub)](https://pub.dev/packages/flutter_lens_wall) | ![downloads](https://img.shields.io/pub/dm/flutter_lens_wall) | ![likes](https://img.shields.io/pub/likes/flutter_lens_wall) | ![points](https://img.shields.io/pub/points/flutter_lens_wall) |
 | `flutter_motion_gate` | [![pub](https://img.shields.io/pub/v/flutter_motion_gate?label=pub)](https://pub.dev/packages/flutter_motion_gate) | ![downloads](https://img.shields.io/pub/dm/flutter_motion_gate) | ![likes](https://img.shields.io/pub/likes/flutter_motion_gate) | ![points](https://img.shields.io/pub/points/flutter_motion_gate) |
 | `flutter_rating_stars` | [![pub](https://img.shields.io/pub/v/flutter_rating_stars?label=pub)](https://pub.dev/packages/flutter_rating_stars) | ![downloads](https://img.shields.io/pub/dm/flutter_rating_stars) | ![likes](https://img.shields.io/pub/likes/flutter_rating_stars) | ![points](https://img.shields.io/pub/points/flutter_rating_stars) |
+| `flutter_ring_carousel` | [![pub](https://img.shields.io/pub/v/flutter_ring_carousel?label=pub)](https://pub.dev/packages/flutter_ring_carousel) | ![downloads](https://img.shields.io/pub/dm/flutter_ring_carousel) | ![likes](https://img.shields.io/pub/likes/flutter_ring_carousel) | ![points](https://img.shields.io/pub/points/flutter_ring_carousel) |
 | `flutter_round_slider` | [![pub](https://img.shields.io/pub/v/flutter_round_slider?label=pub)](https://pub.dev/packages/flutter_round_slider) | ![downloads](https://img.shields.io/pub/dm/flutter_round_slider) | ![likes](https://img.shields.io/pub/likes/flutter_round_slider) | ![points](https://img.shields.io/pub/points/flutter_round_slider) |
 | `flutter_story_list` | [![pub](https://img.shields.io/pub/v/flutter_story_list?label=pub)](https://pub.dev/packages/flutter_story_list) | ![downloads](https://img.shields.io/pub/dm/flutter_story_list) | ![likes](https://img.shields.io/pub/likes/flutter_story_list) | ![points](https://img.shields.io/pub/points/flutter_story_list) |
 | `romantic_shader_widget` | [![pub](https://img.shields.io/pub/v/romantic_shader_widget?label=pub)](https://pub.dev/packages/romantic_shader_widget) | ![downloads](https://img.shields.io/pub/dm/romantic_shader_widget) | ![likes](https://img.shields.io/pub/likes/romantic_shader_widget) | ![points](https://img.shields.io/pub/points/romantic_shader_widget) |
+| `vietqr_dart` | [![pub](https://img.shields.io/pub/v/vietqr_dart?label=pub)](https://pub.dev/packages/vietqr_dart) | ![downloads](https://img.shields.io/pub/dm/vietqr_dart) | ![likes](https://img.shields.io/pub/likes/vietqr_dart) | ![points](https://img.shields.io/pub/points/vietqr_dart) |
 
 <br />
 
