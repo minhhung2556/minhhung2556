@@ -7,7 +7,18 @@ import { fileURLToPath } from 'node:url';
 export const CONFIG = {
   pubPublisher: process.env.PUB_PUBLISHER ?? 'romanticdeveloper.com',
   npmMaintainer: process.env.NPM_MAINTAINER ?? 'romanticdeveloper',
+  // Last-30-day downloads at or above `min` get that badge colour. First match wins.
+  tiers: [
+    { min: 5000, color: 'ff6b00' },
+    { min: 250, color: '2ea44f' },
+  ],
 };
+
+export function tierColor(downloads, tiers = CONFIG.tiers) {
+  return tiers.find((t) => downloads >= t.min)?.color ?? null;
+}
+
+const colorParam = (c) => (c ? `?color=${c}` : '');
 
 const PUB = 'pub-packages';
 const NPM = 'npm-packages';
@@ -41,18 +52,31 @@ export async function listNpmPackages(fetchFn, maintainer) {
   return [...new Set(names)].sort();
 }
 
-export function pubTable(names) {
-  const rows = names.map(
-    (n) =>
-      `| \`${n}\` | [![pub](https://img.shields.io/pub/v/${n}?label=pub)](https://pub.dev/packages/${n}) | ![downloads](https://img.shields.io/pub/dm/${n}) | ![likes](https://img.shields.io/pub/likes/${n}) | ![points](https://img.shields.io/pub/points/${n}) |`,
+export async function pubDownloads(fetchFn, name) {
+  return (await getJson(fetchFn, `https://pub.dev/api/packages/${name}/score`)).downloadCount30Days ?? 0;
+}
+
+export async function npmDownloads(fetchFn, name) {
+  return (await getJson(fetchFn, `https://api.npmjs.org/downloads/point/last-month/${name}`)).downloads ?? 0;
+}
+
+// Highest downloads first, ties by name.
+function byDownloads(items) {
+  return [...items].sort((a, b) => b.downloads - a.downloads || a.name.localeCompare(b.name));
+}
+
+export function pubTable(items, tiers = CONFIG.tiers) {
+  const rows = byDownloads(items).map(
+    ({ name: n, downloads }) =>
+      `| \`${n}\` | [![pub](https://img.shields.io/pub/v/${n}?label=pub)](https://pub.dev/packages/${n}) | ![downloads](https://img.shields.io/pub/dm/${n}${colorParam(tierColor(downloads, tiers))}) | ![likes](https://img.shields.io/pub/likes/${n}) | ![points](https://img.shields.io/pub/points/${n}) |`,
   );
   return ['| Package | Version | Downloads | Likes | Points |', '| --- | --- | --- | --- | --- |', ...rows].join('\n');
 }
 
-export function npmTable(names) {
-  const rows = names.map(
-    (n) =>
-      `| \`${n}\` | [![npm](https://img.shields.io/npm/v/${n}?label=npm)](https://www.npmjs.com/package/${n}) | ![downloads](https://img.shields.io/npm/dm/${n}) |`,
+export function npmTable(items, tiers = CONFIG.tiers) {
+  const rows = byDownloads(items).map(
+    ({ name: n, downloads }) =>
+      `| \`${n}\` | [![npm](https://img.shields.io/npm/v/${n}?label=npm)](https://www.npmjs.com/package/${n}) | ![downloads](https://img.shields.io/npm/dm/${n}${colorParam(tierColor(downloads, tiers))}) |`,
   );
   return ['| Package | Version | Downloads |', '| --- | --- | --- |', ...rows].join('\n');
 }
@@ -69,7 +93,17 @@ export async function render(readme, fetchFn = fetch, config = CONFIG) {
     listNpmPackages(fetchFn, config.npmMaintainer),
   ]);
   if (!pub.length || !npm.length) throw new Error(`empty list (pub=${pub.length}, npm=${npm.length}), refusing to overwrite`);
-  return replaceBlock(replaceBlock(readme, PUB, pubTable(pub)), NPM, npmTable(npm));
+  const withDownloads = (names, get) =>
+    Promise.all(names.map(async (name) => ({ name, downloads: await get(fetchFn, name) })));
+  const [pubItems, npmItems] = await Promise.all([
+    withDownloads(pub, pubDownloads),
+    withDownloads(npm, npmDownloads),
+  ]);
+  return replaceBlock(
+    replaceBlock(readme, PUB, pubTable(pubItems, config.tiers)),
+    NPM,
+    npmTable(npmItems, config.tiers),
+  );
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
