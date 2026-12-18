@@ -86,6 +86,7 @@ Fragment shaders ready for [`romantic_shader_widget`](https://pub.dev/packages/r
 
 ### 📦 &nbsp; Packages on pub.dev
 
+<!-- pub-packages:start -->
 | Package | Version | Downloads | Likes | Points |
 | --- | --- | --- | --- | --- |
 | `flutter_add_to_cart_button` | [![pub](https://img.shields.io/pub/v/flutter_add_to_cart_button?label=pub)](https://pub.dev/packages/flutter_add_to_cart_button) | ![downloads](https://img.shields.io/pub/dm/flutter_add_to_cart_button) | ![likes](https://img.shields.io/pub/likes/flutter_add_to_cart_button) | ![points](https://img.shields.io/pub/points/flutter_add_to_cart_button) |
@@ -107,15 +108,18 @@ Fragment shaders ready for [`romantic_shader_widget`](https://pub.dev/packages/r
 | `flutter_story_list` | [![pub](https://img.shields.io/pub/v/flutter_story_list?label=pub)](https://pub.dev/packages/flutter_story_list) | ![downloads](https://img.shields.io/pub/dm/flutter_story_list) | ![likes](https://img.shields.io/pub/likes/flutter_story_list) | ![points](https://img.shields.io/pub/points/flutter_story_list) |
 | `romantic_shader_widget` | [![pub](https://img.shields.io/pub/v/romantic_shader_widget?label=pub)](https://pub.dev/packages/romantic_shader_widget) | ![downloads](https://img.shields.io/pub/dm/romantic_shader_widget) | ![likes](https://img.shields.io/pub/likes/romantic_shader_widget) | ![points](https://img.shields.io/pub/points/romantic_shader_widget) |
 | `vietqr_dart` | [![pub](https://img.shields.io/pub/v/vietqr_dart?label=pub)](https://pub.dev/packages/vietqr_dart) | ![downloads](https://img.shields.io/pub/dm/vietqr_dart) | ![likes](https://img.shields.io/pub/likes/vietqr_dart) | ![points](https://img.shields.io/pub/points/vietqr_dart) |
+<!-- pub-packages:end -->
 
 <br />
 
 ### 📦 &nbsp; Packages on npm
 
+<!-- npm-packages:start -->
 | Package | Version | Downloads |
 | --- | --- | --- |
 | `react-bloom-strip` | [![npm](https://img.shields.io/npm/v/react-bloom-strip?label=npm)](https://www.npmjs.com/package/react-bloom-strip) | ![downloads](https://img.shields.io/npm/dm/react-bloom-strip) |
 | `react-lens-wall` | [![npm](https://img.shields.io/npm/v/react-lens-wall?label=npm)](https://www.npmjs.com/package/react-lens-wall) | ![downloads](https://img.shields.io/npm/dm/react-lens-wall) |
+<!-- npm-packages:end -->
 
 <br />
 
